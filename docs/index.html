@@ -89,29 +89,26 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
   <!--radix_placeholder_meta_tags-->
-  <title>Anthony Rocher</title>
+  <title>Anthony Rocher: Bienvenue</title>
 
-  <meta property="description" itemprop="description" content="Welcome to my personal website - page under construction"/>
 
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
-  <meta property="og:title" content="Anthony Rocher"/>
+  <meta property="og:title" content="Anthony Rocher: Bienvenue"/>
   <meta property="og:type" content="article"/>
-  <meta property="og:description" content="Welcome to my personal website - page under construction"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Anthony Rocher"/>
 
   <!--  https://dev.twitter.com/cards/types/summary -->
   <meta property="twitter:card" content="summary"/>
-  <meta property="twitter:title" content="Anthony Rocher"/>
-  <meta property="twitter:description" content="Welcome to my personal website - page under construction"/>
+  <meta property="twitter:title" content="Anthony Rocher: Bienvenue"/>
 
   <!--/radix_placeholder_meta_tags-->
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","image","description","site"]}},"value":[{"type":"character","attributes":{},"value":["Anthony Rocher"]},{"type":"character","attributes":{},"value":["img/profil.png"]},{"type":"character","attributes":{},"value":["Welcome to my personal website - page under construction\n"]},{"type":"character","attributes":{},"value":["distill::distill_website"]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","image","site"]}},"value":[{"type":"character","attributes":{},"value":["Bienvenue"]},{"type":"character","attributes":{},"value":["img/profil.png"]},{"type":"character","attributes":{},"value":["distill::distill_website"]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -2127,7 +2124,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     display: flex;
     align-items: center;
     gap: 2rem;
-    margin: 2rem 0;
+    margin-top: 0;
+    margin-bottom: 1rem;
   }
 
   .profile-pic {
@@ -2280,6 +2278,98 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     border-radius: 6px;
     display: block;
   }
+
+  /* Page d'accueil : moins d'espace au-dessus du bloc "photo + About me" */
+  .about {
+    margin-top: 0;
+  }
+
+  d-article section.about-text {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  /* Page d'accueil : sections "Teaching", "Cultural recommendations"... */
+  d-article section.home-section {
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+  }
+
+  .home-section h2 {
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    font-size: 1.5rem;
+  }
+
+  /* Teaching : frise verticale */
+  .timeline {
+    border-left: 2px solid #3498db;
+    padding-left: 1.5rem;
+    margin-left: 0.5rem;
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 1.5rem;
+  }
+
+  .timeline-item::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.5rem - 7px);
+    top: 0.35rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid #3498db;
+  }
+
+  .timeline-item p {
+    margin: 0.2rem 0;
+  }
+
+  .timeline-date {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #3498db;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* Page d'accueil : recommandation musicale (image + note à côté) */
+  .song {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .song > p:first-child {
+    flex-shrink: 0;
+    margin: 0;
+  }
+
+  .song-link {
+    display: block;
+    border-bottom: none !important;
+  }
+
+  .song-thumb {
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  .song-note p {
+    margin: 0.3rem 0;
+  }
+
+  @media (max-width: 600px) {
+    .song {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
   </style>
   <!--/radix_placeholder_site_in_header-->
 
@@ -2292,7 +2382,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"Anthony Rocher","description":"Welcome to my personal website - page under construction","authors":[]}
+{"title":"Bienvenue","authors":[]}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2319,11 +2409,11 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--/radix_placeholder_site_before_body-->
 
 <div class="d-title">
-<h1>Anthony Rocher</h1>
+<h1>Bienvenue</h1>
 
 <!--radix_placeholder_categories-->
 <!--/radix_placeholder_categories-->
-<p><p>Welcome to my personal website - page under construction</p></p>
+
 </div>
 
 
@@ -2340,6 +2430,17 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 </section>
 </div>
+<section id="a-song-recommendation" class="home-section">
+<h2>A song recommendation</h2>
+<div class="song">
+<p><a href="https://www.youtube.com/watch?v=kRB718Y7N9A" class="song-link" target="_blank"><img src="img/django.jpg" class="song-thumb" alt="Song cover" width="240" /></a></p>
+<div class="song-note">
+<p><strong>J’attendrai</strong> · Django Reinhardt</p>
+<p>If your visiting, thank you,
+I am also waiting for your return!</p>
+</div>
+</div>
+</section>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->

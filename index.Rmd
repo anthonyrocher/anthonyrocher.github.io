@@ -1,7 +1,6 @@
 ---
+title: "Bienvenue"
 image: "img/profil.png"
-description: |
-  Bienvenue
 site: distill::distill_website
 ---
 
@@ -20,3 +19,18 @@ I recently graduated with a master's degree in **Advanced Economics** at the **E
 :::
 :::
 ::::::
+
+::::: {.home-section}
+## A song recommendation
+
+:::: {.song}
+[![](img/django.jpg){.song-thumb width="240px" alt="Song cover"}](https://www.youtube.com/watch?v=kRB718Y7N9A){.song-link target="_blank"}
+
+::: {.song-note}
+**J'attendrai** · Django Reinhardt
+
+If your visiting, thank you,
+I am also waiting for your return!
+:::
+::::
+:::::
