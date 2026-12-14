@@ -10,6 +10,7 @@ site: distill::distill_website
 <button class="tag" data-filter="r">`r fontawesome::fa("r-project")` R</button>
 <button class="tag" data-filter="python">`r fontawesome::fa("python")` Python</button>
 <button class="tag" data-filter="qgis">`r fontawesome::fa("map")` QGIS</button>
+<button class="tag" data-filter="stata">`r fontawesome::fa("chart-line")` Stata</button>
 </div>
 
 <p id="no-result" class="is-hidden">No project in this category yet.</p>
