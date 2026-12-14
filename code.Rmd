@@ -1,31 +1,73 @@
 ---
-title: "Code - Forthcoming"
+title: "Code"
+description: |
+  Short descriptions of some of my projects.
+site: distill::distill_website
 ---
 
-## Mapping Japan
+<div class="tag-filter">
+<button class="tag active" data-filter="all">`r fontawesome::fa("layer-group")` All</button>
+<button class="tag" data-filter="r">`r fontawesome::fa("r-project")` R</button>
+<button class="tag" data-filter="python">`r fontawesome::fa("python")` Python</button>
+<button class="tag" data-filter="qgis">`r fontawesome::fa("map")` QGIS</button>
+</div>
+
+<p id="no-result" class="is-hidden">No project in this category yet.</p>
+
+::::: {.project data-categories="r"}
+## Dépenses fiscales (Tax Expenditure)
 
 :::: {style="display: flex; align-items: center; justify-content: space-between;"}
 ::: {.column width="40%"}
-[![](img/japan.jpg){width=100% style="height: 150px; object-fit: cover; object-position: center;"}]()
+[![](img/ccomptes.jpg){width=100% style="height: 150px; object-fit: cover; object-position: center;"}](https://anthonyrocher.github.io/D-penses-fiscales/)
 :::
 
 ::: {.column width="57%"}
-[Learning QGIS with data from Japan]()
+[Enquête sur les dépenses fiscales](https://anthonyrocher.github.io/D-penses-fiscales/)
 
-<sub>Project website [`r fontawesome::fa("external-link")`]()</sub>
+<sub>Project website [`r fontawesome::fa("external-link")`](https://anthonyrocher.github.io/D-penses-fiscales/)</sub>
 :::
 ::::
+:::::
 
-## Machine Learning Project
+::::: {.project data-categories="qgis"}
+## Master's Thesis (still a work in progress)
 
 :::: {style="display: flex; align-items: center; justify-content: space-between;"}
 ::: {.column width="40%"}
-[![](img/neige.jpg){width=100%}](https://github.com/anthonyrocher/machine_learning_project)
+[![](img/kobe.jpeg){width=100% style="height: 150px; object-fit: cover; object-position: center;"}](https://anthonyrocher.github.io/Master-s-Thesis-Website/workflow.html)
 :::
 
 ::: {.column width="57%"}
-[Predicting the risk of developing a tumor](https://github.com/anthonyrocher/machine_learning_project)
+[Learning QGIS with data from Japan](https://anthonyrocher.github.io/Master-s-Thesis-Website/workflow.html)
 
-<sub>Project website [`r fontawesome::fa("external-link")`](https://anthonyrocher.github.io/machine_learning_project/index.html)</sub>
+<sub>Project website [`r fontawesome::fa("external-link")`](https://anthonyrocher.github.io/Master-s-Thesis-Website/workflow.html)</sub>
 :::
 ::::
+:::::
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var buttons  = document.querySelectorAll(".tag-filter .tag");
+  var projects = document.querySelectorAll(".project");
+  var empty    = document.getElementById("no-result");
+
+  function apply(filter) {
+    var shown = 0;
+    projects.forEach(function (p) {
+      var cats  = (p.dataset.categories || "").split(/\s+/);
+      var match = filter === "all" || cats.indexOf(filter) !== -1;
+      p.classList.toggle("is-hidden", !match);
+      if (match) shown++;
+    });
+    empty.classList.toggle("is-hidden", shown > 0);
+    buttons.forEach(function (b) {
+      b.classList.toggle("active", b.dataset.filter === filter);
+    });
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () { apply(b.dataset.filter); });
+  });
+});
+</script>
