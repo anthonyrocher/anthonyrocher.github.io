@@ -11,8 +11,8 @@ navbar:
       href: research.html
     - text: "Code"
       href: code.html
-    - text: "Resume"
-      href: "/resume/ROCHER_Anthony_resume.pdf"
+    - text: "CV"
+      href: "/resume/CV_english.pdf"
     - icon: fa fa-github
       href: https://github.com/anthonyrocher
 output:

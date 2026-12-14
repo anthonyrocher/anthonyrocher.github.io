@@ -1,26 +1,12 @@
 {
   "articles": [
     {
-      "path": "code.html",
-      "title": "Code - Forthcoming",
-      "author": [],
-      "contents": "\nMapping Japan\n\n\n\n\n\nLearning QGIS with data from Japan\nProject website \n\n\nMachine Learning Project\n\n\n\n\n\nPredicting the risk of developing a tumor\nProject website \n\n\n\n\n\n",
-      "last_modified": "2026-02-02T18:27:16+09:00"
-    },
-    {
       "path": "index.html",
       "title": "Anthony Rocher",
       "description": "Welcome to my personal website - page under construction\n",
       "author": [],
-      "contents": "\n\n Email\n GitHub\n\nAbout Me\nI am in my final year of my master’s degree in Advanced Economics at the ENS of Lyon. My main interests are urban economics, real estate economics, and environmental economics. I am writing my master’s thesis on earthquake-risk mapping and its social cost, focusing on the impacts on land and real estate prices in Japan. I am currently visiting the Department of Civil Engineering of Kobe University (Japan).\n\n\n\n",
-      "last_modified": "2026-04-06T14:16:27+09:00"
-    },
-    {
-      "path": "research.html",
-      "title": "Research",
-      "author": [],
-      "contents": "\nMaster’s Thesis in Progress\n\n\n\n\n\nSeismic Hazard Mapping In Japan:effects on land and real estate prices\nProject website \n\n\n\n\n\n",
-      "last_modified": "2026-04-06T14:20:30+09:00"
+      "contents": "\n\n\nAbout Me\nI recently graduated with a master’s degree in Advanced Economics at the ENS of Lyon. I really like working with spatial data, so I particularly enjoy spatial economics and geography. I am interested in investigating usual topics in economics from the spatial approach, and I think they are many interesting topics to delve into that direction.\n\n Email\n GitHub\n LinkedIn\n\n\n\n\n\n",
+      "last_modified": "2026-12-05T15:12:48+01:00"
     }
   ],
   "collections": []
