@@ -2,7 +2,6 @@
 title: "Code"
 description: |
   Short descriptions of some of my projects.
-site: distill::distill_website
 ---
 
 <div class="tag-filter">

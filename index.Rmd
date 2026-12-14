@@ -1,8 +1,7 @@
 ---
-title: "Anthony Rocher"
 image: "img/profil.png"
 description: |
-  Welcome to my personal website - page under construction
+  Bienvenue
 site: distill::distill_website
 ---
 
