@@ -56,10 +56,10 @@ description: |
 :::
 
 ::: {.column width="57%"}
-[Classifying diseases based on symptoms]()
+[Classifying diseases based on symptoms](https://anthonyrocher.github.io/machine_learning_project/)
 
 <sub>`r fontawesome::fa("user-tie")` Supervised by [Louise Inguere](https://www.cergic-lyon.fr/louise-inguere) (ENS Lyon) and [Vincent Bagilet](https://vincentbagilet.github.io/) (ENS Lyon)</sub><br />
-<sub>Project website [`r fontawesome::fa("external-link")`]()</sub>
+<sub>Project website [`r fontawesome::fa("external-link")`](https://anthonyrocher.github.io/machine_learning_project/)</sub>
 :::
 ::::
 :::::
