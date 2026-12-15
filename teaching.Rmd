@@ -17,7 +17,7 @@ Volunteer tutor
 
 <sub>`r fontawesome::fa("graduation-cap")` Japanese students</sub><br />
 <sub>`r fontawesome::fa("location-dot")` Kobe University</sub><br />
-<sub>`r fontawesome::fa("calendar")` Spring</sub>
+<sub>`r fontawesome::fa("calendar")` Spring 2026</sub>
 :::
 ::::
 :::::

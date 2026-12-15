@@ -1,7 +1,7 @@
 ---
 title: "Code"
 description: |
-  Short descriptions of some of my projects.
+  Some samples of my codes.
 ---
 
 <div class="tag-filter">
