@@ -10,7 +10,7 @@ site: distill::distill_website
 ::: {.about-text}
 ## About Me
 
-I recently graduated with a master's degree in **Advanced Economics** at the **ENS of Lyon**. I really like working with spatial data, so I particularly enjoy spatial economics and geography. I am interested in investigating usual topics in economics from the spatial approach, and I think they are many interesting topics to delve into that direction.
+I recently graduated with a master's degree in **Advanced Economics** at the **ENS of Lyon**. My research interests lie in spatial economics, urban economics, innovation and R&D economics and labor economics. I am looking for a pre-doctoral position to prepare my PhD research statement. 
 
 ::: {.contact-links}
 [`r fontawesome::fa("envelope")` Email](mailto:anthony.rocher@ens-lyon.fr)
@@ -19,6 +19,13 @@ I recently graduated with a master's degree in **Advanced Economics** at the **E
 :::
 :::
 ::::::
+
+::::: {.home-section}
+## What I like about econometrics
+
+I really started to like econometrics the day I connected it with the philosophy of Leibniz. There is an infinite number of worlds and we live in one of them. What would I be if I had made a different decision? Perhaps a counterfactual acts as a magnifying glass on what is happening in a world close to our own. If you think about it, there are as many counterfactuals as there are different worlds. From there, so many questions. Anyway, econometrics is fun!
+
+:::::
 
 ::::: {.home-section}
 ## A song recommendation
