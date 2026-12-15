@@ -1,0 +1,115 @@
+---
+title: "Teaching"
+---
+
+:::::: {.teaching-grid .l-page}
+
+::::: {.project}
+## French
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+![](img/victor.jpg){width=100% style="object-fit: cover; object-position: center;"}
+:::
+
+::: {.column width="57%"}
+Volunteer tutor
+
+<sub>`r fontawesome::fa("graduation-cap")` Japanese students</sub><br />
+<sub>`r fontawesome::fa("location-dot")` Kobe University</sub><br />
+<sub>`r fontawesome::fa("calendar")` Spring</sub>
+:::
+::::
+:::::
+
+::::: {.project}
+## Econometrics
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+![](img/toolbox.jpg){width=100% style="object-fit: cover; object-position: center;"}
+:::
+
+::: {.column width="57%"}
+Teaching assistant
+
+<sub>`r fontawesome::fa("graduation-cap")` Undergrad</sub><br />
+<sub>`r fontawesome::fa("location-dot")` ENS Lyon</sub><br />
+<sub>`r fontawesome::fa("calendar")` Winter 2025 & Winter 2026</sub>
+:::
+::::
+:::::
+
+::::: {.project}
+## Statistics
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+![](img/stat.jpg){width=100% style="object-fit: cover; object-position: center;"}
+:::
+
+::: {.column width="57%"}
+Teaching assistant
+
+<sub>`r fontawesome::fa("graduation-cap")` Undergrad</sub><br />
+<sub>`r fontawesome::fa("location-dot")` ENS Lyon</sub><br />
+<sub>`r fontawesome::fa("calendar")` Winter 2025 & Winter 2026</sub>
+:::
+::::
+:::::
+
+::::: {.project}
+## Macroeconomics
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+![](img/robert.jpg){width=100% style="object-fit: cover; object-position: center;"}
+:::
+
+::: {.column width="57%"}
+Teaching assistant
+
+<sub>`r fontawesome::fa("graduation-cap")` Undergrad</sub><br />
+<sub>`r fontawesome::fa("location-dot")` ENS Lyon</sub><br />
+<sub>`r fontawesome::fa("calendar")` Autumn 2024</sub>
+:::
+::::
+:::::
+
+::::: {.project}
+## Economics and Sociology
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+![](img/max.jpg){width=100% style="object-fit: cover; object-position: center;"}
+:::
+
+::: {.column width="57%"}
+Oral examiner
+
+<sub>`r fontawesome::fa("graduation-cap")` CPGE B/L</sub><br />
+<sub>`r fontawesome::fa("location-dot")` Lycée du Parc, Lyon</sub><br />
+<sub>`r fontawesome::fa("calendar")` 2025</sub>
+:::
+::::
+:::::
+
+::::: {.project}
+## Mathematics
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+![](img/maths.jpg){width=100% style="object-fit: cover; object-position: center;"}
+:::
+
+::: {.column width="57%"}
+Volunteer tutor
+
+<sub>`r fontawesome::fa("graduation-cap")` High-school students</sub><br />
+<sub>`r fontawesome::fa("location-dot")` ENS Lyon</sub><br />
+<sub>`r fontawesome::fa("calendar")` 2023–2025</sub>
+:::
+::::
+:::::
+
+::::::

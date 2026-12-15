@@ -2370,6 +2370,38 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
       align-items: flex-start;
     }
   }
+
+  /* Page "Teaching" : grille sur deux colonnes */
+  .teaching-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem 2.5rem;
+  }
+
+  d-article .teaching-grid section.project {
+    margin-bottom: 0;
+  }
+
+  .teaching-grid .project h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .teaching-grid .project > div {
+    gap: 1rem;
+  }
+
+  .teaching-grid .project img {
+    width: 110px !important;
+    height: 110px !important;
+  }
+
+  /* Sur mobile : une seule colonne */
+  @media (max-width: 768px) {
+    .teaching-grid {
+      grid-template-columns: 1fr;
+    }
+  }
   </style>
   <!--/radix_placeholder_site_in_header-->
 
@@ -2395,6 +2427,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <div class="nav-right">
 <a href="index.html">Home</a>
 <a href="research.html">Research</a>
+<a href="teaching.html">Teaching</a>
 <a href="code.html">Code</a>
 <a href="/resume/CV_english.pdf">CV</a>
 <a href="https://github.com/anthonyrocher">
