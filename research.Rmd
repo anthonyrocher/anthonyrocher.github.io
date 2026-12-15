@@ -13,7 +13,26 @@ title: "Research"
 ::: {.column width="57%"}
 [Seismic Hazard Mapping In Japan:<br />effects on land and real estate prices](https://anthonyrocher.github.io/Master-s-Thesis-Website/)
 
+<sub>`r fontawesome::fa("user-tie")` Supervised by [Florence Goffette-Nagot](https://florencegn.github.io/) (CNRS / ENS Lyon) and [Sophie Buhnik](https://cv.hal.science/sophie-buhnik) (ESPI)</sub><br />
 <sub>Project website [`r fontawesome::fa("external-link")`](https://anthonyrocher.github.io/Master-s-Thesis-Website/)</sub>
+:::
+::::
+:::::
+
+
+::::: {.project}
+## Senior Thesis
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+[![](img/waste.jpg){width=100% style="height: 150px; object-fit: cover; object-position: center;"}]()
+:::
+
+::: {.column width="57%"}
+[Case Control Study for Nudge in School Canteens]()
+
+<sub>`r fontawesome::fa("user-tie")` Supervised by [Sophie Hatte](https://sites.google.com/site/sophiehatte/) (ENS Lyon)</sub><br />
+<sub>Paper [`r fontawesome::fa("file-pdf")`](papers/senior_thesis.pdf)</sub>
 :::
 ::::
 :::::

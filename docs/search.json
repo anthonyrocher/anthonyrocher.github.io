@@ -5,22 +5,22 @@
       "title": "Code",
       "description": "Short descriptions of some of my projects.",
       "author": [],
-      "contents": "\n\n\n All\n\n\n R\n\n\n Python\n\n\n QGIS\n\n\n Stata\n\n\n\nNo project in this category yet.\n\nDépenses fiscales (Tax Expenditure)\n\n\n\n\n\nEnquête sur les dépenses fiscales\nProject website \n\n\nMaster’s Thesis (still a work in progress)\n\n\n\n\n\nLearning QGIS with data from Japan\nProject website \n\n\n\n\n\n",
-      "last_modified": "2026-12-14T19:00:44+01:00"
+      "contents": "\n\n\n All\n\n\n R\n\n\n Python\n\n\n QGIS\n\n\n Stata\n\n\n\nNo project in this category yet.\n\nTax Expenditure (Internship)\n\n\n\n\n\nEnquête sur les dépenses fiscales\n Supervised by Laurent Simula (Cour des comptes / ENS Lyon)Project website \n\n\nMapping the Japanese Real Estate Market\n\n\n\n\n\nLearning QGIS with data from Japan\nProject website \n\n\nMachine Learning Project\n\n\n\n\n\nClassifying diseases based on symptoms\n Supervised by Louise Inguere (ENS Lyon) and Vincent Bagilet (ENS Lyon)Project website \n\n\n\n\n\n",
+      "last_modified": "2026-12-15T10:13:23+01:00"
     },
     {
       "path": "index.html",
       "title": "Bienvenue",
       "author": [],
       "contents": "\n\n\nAbout Me\nI recently graduated with a master’s degree in Advanced Economics at the ENS of Lyon. I really like working with spatial data, so I particularly enjoy spatial economics and geography. I am interested in investigating usual topics in economics from the spatial approach, and I think they are many interesting topics to delve into that direction.\n\n Email\n GitHub\n LinkedIn\n\n\nA song recommendation\n\n\n\nJ’attendrai · Django Reinhardt\nIf your visiting, thank you,\nI am also waiting for your return!\n\n\n\n\n\n",
-      "last_modified": "2026-12-14T19:00:47+01:00"
+      "last_modified": "2026-12-15T10:13:24+01:00"
     },
     {
       "path": "research.html",
       "title": "Research",
       "author": [],
-      "contents": "\nMaster’s Thesis (still a work in progress)\n\n\n\n\n\nSeismic Hazard Mapping In Japan:effects on land and real estate prices\nProject website \n\n\n\n\n\n",
-      "last_modified": "2026-12-14T19:00:48+01:00"
+      "contents": "\nMaster’s Thesis (still a work in progress)\n\n\n\n\n\nSeismic Hazard Mapping In Japan:effects on land and real estate prices\n Supervised by Florence Goffette-Nagot (CNRS / ENS Lyon) and Sophie Buhnik (ESPI)Project website \n\n\nSenior Thesis\n\n\n\n\n\nCase Control Study for Nudge in School Canteens\n Supervised by Sophie Hatte (ENS Lyon)Paper \n\n\n\n\n\n",
+      "last_modified": "2026-12-15T10:13:26+01:00"
     }
   ],
   "collections": []
