@@ -10,7 +10,7 @@ site: distill::distill_website
 ::: {.about-text}
 ## About Me
 
-I recently graduated with a master's degree in **Advanced Economics** at the **ENS of Lyon**. My research interests lie in spatial economics, urban economics, innovation and R&D economics and labor economics. I am looking for a pre-doctoral position to prepare my PhD research statement. 
+I recently graduated with a master's degree in **Advanced Economics** at the **ENS of Lyon**. My research interests lie in spatial economics, urban economics, innovation and R&D economics and AI economics. I am looking for a pre-doctoral position to prepare my PhD research statement. 
 
 ::: {.contact-links}
 [`r fontawesome::fa("envelope")` Email](mailto:anthony.rocher@ens-lyon.fr)
@@ -19,6 +19,25 @@ I recently graduated with a master's degree in **Advanced Economics** at the **E
 :::
 :::
 ::::::
+
+::::: {.home-section .project}
+## Current internship -- the Cour des comptes
+
+:::: {style="display: flex; align-items: center; justify-content: space-between;"}
+::: {.column width="40%"}
+[![](img/cc.jpg){width=100% style="height: 150px; object-fit: cover; object-position: center;"}](https://anthonyrocher.github.io/D-penses-fiscales/)
+:::
+
+::: {.column width="57%"}
+1<sup>re</sup> chambre, 1<sup>re</sup> section
+
+<sub>`r fontawesome::fa("user-tie")` Supervised by [Laurent Simula](https://laurentsimula.wordpress.com/a-propos/)</sub>
+
+- Redistribution and inequalities in France (Senatorial Commission)
+- Tax expenditures [`r fontawesome::fa("external-link")`](https://anthonyrocher.github.io/D-penses-fiscales/)
+:::
+::::
+:::::
 
 ::::: {.home-section}
 ## What I like about econometrics

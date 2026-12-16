@@ -292,3 +292,31 @@ d-article .teaching-grid section.project {
     grid-template-columns: 1fr;
   }
 }
+
+/* Accueil : bloc "Current internship" — texte compact, tirets */
+d-article .home-section.project .column {
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+d-article .home-section.project .column p {
+  margin: 0 0 0.2rem;
+}
+
+d-article .home-section.project .column ul {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding-left: 0;
+}
+
+d-article .home-section.project .column li {
+  position: relative;
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+d-article .home-section.project .column li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+}
