@@ -320,3 +320,65 @@ d-article .home-section.project .column li::before {
   position: absolute;
   left: 0;
 }
+/* Accueil : "Education" et "Research Experience", façon CV
+   (intitulé à gauche, date et ville à droite) */
+.cv-entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.cv-entry:last-child {
+  margin-bottom: 0;
+}
+
+.cv-main {
+  flex: 1;
+}
+
+.cv-main p,
+.cv-side p {
+  margin: 0 0 0.2rem;
+}
+
+.cv-main strong {
+  color: #2c3e50;
+}
+
+.cv-main sub {
+  color: #555;
+  line-height: 1.5;
+}
+
+.cv-side {
+  flex-shrink: 0;
+  text-align: right;
+  font-weight: 600;
+  color: #3498db;
+}
+
+.cv-city {
+  font-weight: 400;
+  font-style: italic;
+  color: #7f8c8d;
+}
+
+/* Sur mobile : date et ville passent sous l'intitulé */
+@media (max-width: 600px) {
+  .cv-entry {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .cv-side {
+    order: -1;
+    text-align: left;
+  }
+}
+
+/* Accueil : un peu plus d'air au-dessus d'Education et Research Experience */
+d-article section.home-section.cv-section {
+  margin-top: 2.5rem;
+}

@@ -39,11 +39,82 @@ I recently graduated with a master's degree in **Advanced Economics** at the **E
 ::::
 :::::
 
-::::: {.home-section}
-## What I like about econometrics
+::::: {.home-section .cv-section}
+## Education
 
-I really started to like econometrics the day I connected it with the philosophy of Leibniz. There is an infinite number of worlds and we live in one of them. What would I be if I had made a different decision? Perhaps a counterfactual acts as a magnifying glass on what is happening in a world close to our own. If you think about it, there are as many counterfactuals as there are different worlds. From there, so many questions. Anyway, econometrics is fun!
+:::: {.cv-entry}
+::: {.cv-main}
+**Master of Research in Economics**<br />
+*École Normale Supérieure de Lyon*
 
+<sub>`r fontawesome::fa("book-open")` Key coursework: Econometrics, Machine Learning, Microeconomics</sub>
+:::
+
+::: {.cv-side}
+2023 – 2027<br />
+<span class="cv-city">Lyon, France</span>
+:::
+::::
+
+:::: {.cv-entry}
+::: {.cv-main}
+**CPGE B/L, Humanities and Social Sciences**<br />
+*Lycée Jacques Amyot, Lycée Michel Montaigne*
+
+<sub>`r fontawesome::fa("book-open")` Intensive undergraduate program in social sciences</sub>
+:::
+
+::: {.cv-side}
+2019 – 2023<br />
+<span class="cv-city">Clermont-Ferrand, Melun, Bordeaux</span>
+:::
+::::
+:::::
+
+::::: {.home-section .cv-section}
+## Research Experience
+
+:::: {.cv-entry}
+::: {.cv-main}
+**Visiting Student**<br />
+*Department of Economic Engineering, Kobe University*
+
+<sub>`r fontawesome::fa("user-tie")` Hosted by Prof. Atsushi Koike</sub>
+:::
+
+::: {.cv-side}
+Feb – Sep 2026<br />
+<span class="cv-city">Kobe, Japan</span>
+:::
+::::
+
+:::: {.cv-entry}
+::: {.cv-main}
+**Master's Thesis Workshop**<br />
+*École Normale Supérieure de Lyon*
+
+<sub>`r fontawesome::fa("user-tie")` Supervised by [Cédric Chambru](https://cedricchambru.github.io/) (ENS Lyon)</sub>
+:::
+
+::: {.cv-side}
+2025-2026<br />
+<span class="cv-city">Lyon, France</span>
+:::
+::::
+
+:::: {.cv-entry}
+::: {.cv-main}
+**Research Assistant in Information Economics**<br />
+*Center for Economic Research on Governance, Inequality and Conflict*
+
+<sub>`r fontawesome::fa("user-tie")` Supervised by Prof. [Camille Urvoy](https://sites.google.com/view/camille-urvoy/home) and Prof. [Elisa Mougin](https://sites.google.com/view/emougin/home) </sub><br />
+:::
+
+::: {.cv-side}
+Apr – Jul 2025<br />
+<span class="cv-city">Lyon, France</span>
+:::
+::::
 :::::
 
 ::::: {.home-section}
@@ -60,4 +131,3 @@ I am also waiting for your return!
 :::
 ::::
 :::::
-
