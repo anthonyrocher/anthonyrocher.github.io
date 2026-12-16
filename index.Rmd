@@ -46,8 +46,6 @@ I recently graduated with a master's degree in **Advanced Economics** at the **E
 ::: {.cv-main}
 **Master of Research in Economics**<br />
 *École Normale Supérieure de Lyon*
-
-<sub>`r fontawesome::fa("book-open")` Key coursework: Econometrics, Machine Learning, Microeconomics</sub>
 :::
 
 ::: {.cv-side}
@@ -60,8 +58,6 @@ I recently graduated with a master's degree in **Advanced Economics** at the **E
 ::: {.cv-main}
 **CPGE B/L, Humanities and Social Sciences**<br />
 *Lycée Jacques Amyot, Lycée Michel Montaigne*
-
-<sub>`r fontawesome::fa("book-open")` Intensive undergraduate program in social sciences</sub>
 :::
 
 ::: {.cv-side}
@@ -79,7 +75,7 @@ I recently graduated with a master's degree in **Advanced Economics** at the **E
 **Visiting Student**<br />
 *Department of Economic Engineering, Kobe University*
 
-<sub>`r fontawesome::fa("user-tie")` Hosted by Prof. Atsushi Koike</sub>
+<sub>`r fontawesome::fa("user-tie")` Hosted by Prof. [Atsushi Koike](https://www.researchgate.net/profile/Atsushi-Koike) </sub>
 :::
 
 ::: {.cv-side}
