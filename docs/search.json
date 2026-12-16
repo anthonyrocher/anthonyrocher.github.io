@@ -1,11 +1,33 @@
 {
   "articles": [
     {
+      "path": "code.html",
+      "title": "Code",
+      "description": "Some samples of my codes.",
+      "author": [],
+      "contents": "\n\n\n All\n\n\n R\n\n\n Python\n\n\n QGIS\n\n\n Stata\n\n\n\nNo project in this category yet.\n\nTax Expenditure (Internship)\n\n\n\n\n\nEnquête sur les dépenses fiscales\n Supervised by Laurent Simula (Cour des comptes / ENS Lyon)Project website \n\n\nMapping the Japanese Real Estate Market\n\n\n\n\n\nWorkflow section of the project\nProject website \n\n\nMachine Learning Project\n\n\n\n\n\nClassifying diseases based on symptoms\n Supervised by Louise Inguere (ENS Lyon) and Vincent Bagilet (ENS Lyon)Project website \n\n\n\n\n\n",
+      "last_modified": "2026-12-16T14:18:36+01:00"
+    },
+    {
       "path": "index.html",
       "title": "Bienvenue",
       "author": [],
       "contents": "\n\n\nAbout Me\nI recently graduated with a master’s degree in Advanced Economics at the ENS of Lyon. My research interests lie in spatial economics, urban economics, innovation and R&D economics and AI economics. I am looking for a pre-doctoral position to prepare my PhD research statement.\n\n Email\n GitHub\n LinkedIn\n\n\nCurrent internship – the Cour des comptes\n\n\n\n\n\n1re chambre, 1re section\n Supervised by Laurent Simula\nRedistribution and inequalities in France (Senatorial Commission)\nTax expenditures \n\n\nEducation\n\n\nMaster of Research in EconomicsÉcole Normale Supérieure de Lyon\n\n\n2023 – 2027Lyon, France\n\n\n\n\nCPGE B/L, Humanities and Social SciencesLycée Jacques Amyot, Lycée Michel Montaigne\n\n\n2019 – 2023Clermont-Ferrand, Melun, Bordeaux\n\n\nResearch Experience\n\n\nVisiting StudentDepartment of Economic Engineering, Kobe University\n Hosted by Prof. Atsushi Koike \n\n\nFeb – Sep 2026Kobe, Japan\n\n\n\n\nMaster’s Thesis WorkshopÉcole Normale Supérieure de Lyon\n Supervised by Cédric Chambru (ENS Lyon)\n\n\n2025-2026Lyon, France\n\n\n\n\nResearch Assistant in Information EconomicsCenter for Economic Research on Governance, Inequality and Conflict\n Supervised by Prof. Camille Urvoy and Prof. Elisa Mougin \n\n\nApr – Jul 2025Lyon, France\n\n\nA song recommendation\n\n\n\nJ’attendrai · Django Reinhardt\nIf your visiting, thank you,\nI am also waiting for your return!\n\n\n\n\n\n",
-      "last_modified": "2026-12-16T14:14:52+01:00"
+      "last_modified": "2026-12-16T14:18:40+01:00"
+    },
+    {
+      "path": "research.html",
+      "title": "Research",
+      "author": [],
+      "contents": "\nMaster’s Thesis (still a work in progress)\n\n\n\n\n\nSeismic Hazard Mapping In Japan:effects on land and real estate prices\n Supervised by Florence Goffette-Nagot (CNRS / ENS Lyon) and Sophie Buhnik (ESPI)Project website \n\n\nSenior Thesis\n\n\n\n\n\nCase Control Study for Nudge in School Canteens\n Supervised by Sophie Hatte (ENS Lyon)Paper \n\n\n\n\n\n",
+      "last_modified": "2026-12-16T14:18:45+01:00"
+    },
+    {
+      "path": "teaching.html",
+      "title": "Teaching",
+      "author": [],
+      "contents": "\n\nFrench\n\n\n\n\n\nVolunteer tutor\n Japanese students Kobe University Spring 2026\n\n\nEconometrics\n\n\n\n\n\nTeaching assistant\n Undergrad ENS Lyon Winter 2025 & Winter 2026\n\n\nStatistics\n\n\n\n\n\nTeaching assistant\n Undergrad ENS Lyon Winter 2025 & Winter 2026\n\n\nMacroeconomics\n\n\n\n\n\nTeaching assistant\n Undergrad ENS Lyon Autumn 2024\n\n\nEconomics and Sociology\n\n\n\n\n\nOral examiner\n CPGE B/L Lycée du Parc, Lyon 2025\n\n\nMathematics\n\n\n\n\n\nVolunteer tutor\n High-school students ENS Lyon 2023–2025\n\n\n\n\n\n\n",
+      "last_modified": "2026-12-16T14:18:49+01:00"
     }
   ],
   "collections": []

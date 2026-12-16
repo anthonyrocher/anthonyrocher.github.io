@@ -113,7 +113,7 @@ Apr – Jul 2025<br />
 ::::
 :::::
 
-::::: {.home-section}
+::::: {.home-section .cv-section}
 ## A song recommendation
 
 :::: {.song}
